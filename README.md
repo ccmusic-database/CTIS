@@ -1,6 +1,6 @@
 # 中国传统乐器识别器 WebUI
-[![license](https://img.shields.io/github/license/monetjoe/CTIS.svg)](./LICENSE)
-[![auto-sync](https://github.com/monetjoe/CTIS/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/monetjoe/CTIS/actions/workflows/auto-sync.yml)
+[![license](https://img.shields.io/github/license/ccmusic-database/CTIS.svg)](./LICENSE)
+[![auto-sync](https://github.com/ccmusic-database/CTIS/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/ccmusic-database/CTIS/actions/workflows/auto-sync.yml)
 [![hf](https://img.shields.io/badge/huggingface-CTIS-ffd21e.svg)](https://huggingface.co/spaces/ccmusic-database/CTIS)
 [![ms](https://img.shields.io/badge/modelscope-CTIS-624aff.svg)](https://modelscope.cn/studios/ccmusic-database/CTIS)
 
